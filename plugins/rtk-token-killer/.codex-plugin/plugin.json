@@ -1,0 +1,9 @@
+{
+  "name": "rtk-token-killer",
+  "version": "1.0.0",
+  "description": "Rust Token Killer (rtk v1.4.0) CLI proxy MCP plugin — compresses verbose git, npm, pytest, tsc, ls, grep, and build logs by 60-90% before they enter context.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "RTK Token Killer"
+  }
+}

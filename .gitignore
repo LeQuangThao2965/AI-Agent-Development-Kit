@@ -20,3 +20,10 @@ plugins/rbx-game-ui-ux/References/*/*.png
 
 # Generated local plugin marketplaces (contain machine-specific paths)
 integrations/claude/.local-marketplace/
+
+# Vendored upstream binaries & repos (RTK, VieNeu-TTS, meme-sounds)
+vendors/
+
+# Keep rtk-token-killer plugin tracked despite *token* pattern above
+!plugins/rtk-token-killer/
+!plugins/rtk-token-killer/**

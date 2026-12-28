@@ -1,0 +1,12 @@
+{
+  "name": "vieneu-tts",
+  "displayName": "VieNeu TTS (Free Voice Cloning)",
+  "version": "1.0.0",
+  "description": "Free local Vietnamese & bilingual (vi/en) TTS with instant 3-8s voice cloning (48kHz v3 Turbo ONNX CPU or optional GPU) — drop-in zero-credit replacement for ElevenLabs.",
+  "suggestedPrompts": [
+    "Check VieNeu-TTS installation status and list all available preset and cloned voices.",
+    "Clone a reusable voice profile from a 3-8s WAV sample and synthesize Vietnamese narration to MP3.",
+    "Generate 48kHz Vietnamese/English voiceover normalized to -14 LUFS with emotion tags."
+  ],
+  "disabled": false
+}

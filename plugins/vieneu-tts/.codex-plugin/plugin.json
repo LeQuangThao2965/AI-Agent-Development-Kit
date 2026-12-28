@@ -1,0 +1,9 @@
+{
+  "name": "vieneu-tts",
+  "version": "1.0.0",
+  "description": "Free local Vietnamese & bilingual (vi/en) TTS with instant 3-8s voice cloning (48kHz v3 Turbo ONNX CPU or optional GPU) — drop-in zero-credit replacement for ElevenLabs.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "VieNeu TTS"
+  }
+}

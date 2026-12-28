@@ -1,0 +1,12 @@
+{
+  "name": "meme-sounds",
+  "displayName": "Meme Sounds & Trending SFX",
+  "version": "1.0.0",
+  "description": "Search, browse trending TikTok/viral meme sound effects from MyInstants and DankMachine (38,000+ meme sounds), cache locally, and auto-sanitize to -17.5 LUFS / -1.5 dBTP.",
+  "suggestedPrompts": [
+    "Search trending meme sounds for 'vine boom' or 'bruh' and show direct MP3 URLs.",
+    "Browse the latest 'tiktok trends' meme sounds and download one sanitized to -17.5 LUFS.",
+    "List all cached meme sound MP3 files in AI-Tools."
+  ],
+  "disabled": false
+}

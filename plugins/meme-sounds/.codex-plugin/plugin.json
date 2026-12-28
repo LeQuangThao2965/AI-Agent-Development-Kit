@@ -1,0 +1,9 @@
+{
+  "name": "meme-sounds",
+  "version": "1.0.0",
+  "description": "Search, browse trending TikTok/viral meme sound effects from MyInstants and DankMachine (38,000+ meme sounds), cache locally, and auto-sanitize to -17.5 LUFS / -1.5 dBTP.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Meme Sounds"
+  }
+}

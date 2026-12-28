@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vieneu-tts-mcp": {
+      "command": "python",
+      "args": ["-B", "server/mcp_server.py"],
+      "env": {
+        "AI_TOOLS_ROOT": "D:\\AI-Tools"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "remotion-video-craft",
+  "displayName": "Remotion Video Craft & Post-Production",
+  "version": "0.1.0",
+  "description": "Long-form 16:9 Remotion video direction and post-production skills: high-retention Q&A narration, editorial pacing & bridge cards, 3D framing & color/VFX look, and SFX/ElevenLabs audio mixing.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Write a natural bilingual (vi/en) Q&A narration plan with clock-driven pacing and ElevenLabs safe dry-run checks",
+    "Tighten 16:9 Remotion editorial pacing with independent BridgeCards and run anti-silent-pass frame QA",
+    "Tune 3/4 3D chase/close-up framing, 60-30-10 color contrast, soft volumetric VFX, and 3-tier SFX mixing"
+  ]
+}

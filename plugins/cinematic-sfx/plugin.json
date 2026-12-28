@@ -1,0 +1,12 @@
+{
+  "name": "cinematic-sfx",
+  "displayName": "Cinematic SFX (CC0 & NASA Audio)",
+  "version": "1.0.0",
+  "description": "100% commercial-safe cinematic SFX library & API: local Kenney CC0 / Sonniss GDC packs, NASA Public Domain Audio API (no key), Freesound CC0 API, with auto DSP sanitization (-17.5 LUFS / -1.5 dBTP).",
+  "suggestedPrompts": [
+    "Search local Kenney CC0 packs for sci-fi, impact, or mechanical UI sound effects.",
+    "Search NASA Public Domain Audio for rocket launch or thruster sound effects.",
+    "Export a selected cinematic SFX normalized and de-harshed to -17.5 LUFS / -1.5 dBTP."
+  ],
+  "disabled": false
+}

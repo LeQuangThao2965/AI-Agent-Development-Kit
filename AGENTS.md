@@ -34,6 +34,7 @@ Read `rules/AGENTS.md` and the needed `skills/<name>/SKILL.md` under each plugin
 | `RADK/plugins/radk-viewer` | GLB preview, comparisons, playtest reports | `radk-viewer-evidence` |
 | `plugins/rbx-animation` | Reference-first animation, keyframe pacing, procedural motion | `rbx-animation-reference-workflow`, `rbx-keyframe-pacing`, `rbx-procedural-motion-juice` |
 | `plugins/rbx-game-ui-ux` | HUD layout, input prompts, tactile UI | `rbx-hud-layout-systems`, `rbx-ui-motion-feedback` |
+| `plugins/remotion-video-craft` | 16:9 Remotion editing, framing, color/VFX, Q&A narration, SFX mix | `video-story-narration`, `video-editorial-pacing`, `video-framing-color`, `video-audio-sfx-mix` |
 
 ### When Installed Successfully but AI Cannot Use Plugins
 

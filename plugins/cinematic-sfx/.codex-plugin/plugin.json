@@ -1,0 +1,9 @@
+{
+  "name": "cinematic-sfx",
+  "version": "1.0.0",
+  "description": "100% commercial-safe cinematic SFX library & API: local Kenney CC0 / Sonniss GDC packs, NASA Public Domain Audio API (no key), Freesound CC0 API, with auto DSP sanitization (-17.5 LUFS / -1.5 dBTP).",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cinematic SFX"
+  }
+}
