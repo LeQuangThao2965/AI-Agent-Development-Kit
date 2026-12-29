@@ -1,7 +1,7 @@
 {
   "name": "remotion-video-craft",
   "displayName": "Remotion Video Craft & Post-Production",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Long-form 16:9 Remotion video direction and post-production skills: high-retention Q&A narration, editorial pacing & bridge cards, 3D framing & color/VFX look, and SFX/ElevenLabs audio mixing.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

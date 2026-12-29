@@ -15,9 +15,9 @@ description: Plan 3-tier Remotion audio mixing, contact-synced reusable SFX pool
 - Design **8–12 distinct reusable SFX files** under `public/<project>/sfx/` and place cues by exact mechanical contact frame or transition frame derived from `chapters`.
 - Only mount `<Audio>` tags for files verified present in the manifest so missing audio never causes 404 crashes in Studio or `qa_stills.py`.
 
-## 3. Safe Generation Protocol (ElevenLabs / Free Stack)
-- Read `ELEVENLABS_API_KEY` from `.env` only—never print, hardcode, or commit keys.
-- **Vietnamese model rule:** Use `eleven_v4`, `eleven_v3`, or `eleven_flash_v2_5` for `vi` — **never** `eleven_multilingual_v2` (it lacks Vietnamese support). One voice ID (e.g., George `JBFqnCBsd6RMkjVDRZzb`) on `eleven_v4` can generate matching `vi` and `en` dubs.
-- Always run `--dry-run` first to count characters and unique SFX files (0 credits).
-- Skip existing MP3s by default; use `--force --only <id1,id2>` when regenerating specific edited cues so valid files are never wasted.
+## 3. Safe Generation Protocol (Free-First: VieNeu-TTS / ElevenLabs / edge_tts)
+- **Recommended free local TTS & voice cloning:** Prefer `vieneu-tts` (`vieneu_speak` / `generate_manta_audio.py --engine vieneu` — free local 48 kHz Vietnamese/bilingual ONNX CPU, 3–8s cloning) or `edge_tts` so paid credits are preserved.
+- **Commercial-safe SFX:** Prefer `cinematic-sfx` (Kenney CC0, NASA Public Domain Audio, Sonniss GDC, Freesound CC0 — **hard-block BBC RemArc**). Use `meme-sounds` only for brief (`0.5–1.5s`) comedic stingers.
+- **Mandatory Audio QA Gate:** Run `audio_qa_sanitizer.py --audit` before mixing (`VO -14 LUFS`, one-shot `SFX -17.5 LUFS` [2–4 dB below VO], `beds -21 LUFS` ducked, `-1.5 dBTP` ceiling).
+- **ElevenLabs fallback:** Read `ELEVENLABS_API_KEY` from `.env` only—never print, hardcode, or commit keys. Use `eleven_v4`, `eleven_v3`, or `eleven_flash_v2_5` for `vi` — **never** `eleven_multilingual_v2`. Always run `--dry-run` first and use `--force --only <id1,id2>` for targeted fixes.
 - Validate every MP3 with `ffprobe` (`codec_name == mp3`, positive finite duration) and report `FIT / OVERFLOW`.
